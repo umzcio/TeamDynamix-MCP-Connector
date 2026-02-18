@@ -44,12 +44,12 @@ Write-Host "=============================================="
 Write-Host ""
 Write-Host "Enter the TDX Web API base URL (no trailing slash)."
 Write-Host ""
-Write-Host "Default: https://umt.teamdynamix.com/TDWebApi/api"
+Write-Host "Default: https://yourorg.teamdynamix.com/TDWebApi/api"
 Write-Host ""
 $TdxBaseUrl = Read-Host "TDX Base URL (press Enter for default)"
 
 if ([string]::IsNullOrWhiteSpace($TdxBaseUrl)) {
-    $TdxBaseUrl = "https://umt.teamdynamix.com/TDWebApi/api"
+    $TdxBaseUrl = "https://yourorg.teamdynamix.com/TDWebApi/api"
 }
 
 Write-Host ""

@@ -41,12 +41,12 @@ echo "=============================================="
 echo ""
 echo "Enter the TDX Web API base URL (no trailing slash)."
 echo ""
-echo "Default: https://umt.teamdynamix.com/TDWebApi/api"
+echo "Default: https://yourorg.teamdynamix.com/TDWebApi/api"
 echo ""
 read -p "TDX Base URL (press Enter for default): " TDX_BASE_URL
 
 if [ -z "$TDX_BASE_URL" ]; then
-    TDX_BASE_URL="https://umt.teamdynamix.com/TDWebApi/api"
+    TDX_BASE_URL="https://yourorg.teamdynamix.com/TDWebApi/api"
 fi
 
 echo ""

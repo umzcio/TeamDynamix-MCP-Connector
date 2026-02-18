@@ -34,7 +34,7 @@ Add to your Claude Desktop config (`~/Library/Application Support/Claude/claude_
       "command": "node",
       "args": ["/path/to/TDX-MCP/dist/index.js"],
       "env": {
-        "TDX_BASE_URL": "https://umt.teamdynamix.com/TDWebApi/api",
+        "TDX_BASE_URL": "https://yourorg.teamdynamix.com/TDWebApi/api",
         "TDX_BEID": "your-beid-guid",
         "TDX_WEB_SERVICES_KEY": "your-web-services-key-guid",
         "TDX_APP_ID": "123"
@@ -59,7 +59,7 @@ Tokens are fetched lazily on the first tool call and auto-refreshed after 23 hou
 
 | Variable | Required | Description |
 |----------|----------|-------------|
-| `TDX_BASE_URL` | Yes | TDX Web API base URL (e.g. `https://umt.teamdynamix.com/TDWebApi/api`) |
+| `TDX_BASE_URL` | Yes | TDX Web API base URL (e.g. `https://yourorg.teamdynamix.com/TDWebApi/api`) |
 | `TDX_BEID` | Yes | Admin BEID from TDAdmin |
 | `TDX_WEB_SERVICES_KEY` | Yes | Web Services Key from TDAdmin |
 | `TDX_APP_ID` | Yes | Default TDX application ID (integer) |
@@ -166,7 +166,7 @@ Once configured, you can use natural language in Claude Desktop or Claude Code:
 
 - "Search for open tickets assigned to me"
 - "Get ticket #12345 and show me the comments"
-- "Look up john.doe@umontana.edu in TDX"
+- "Look up john.doe@example.com in TDX"
 - "Search the knowledge base for VPN setup instructions"
 - "Find all assets in the IT department"
 - "Create a ticket for a new software request"
