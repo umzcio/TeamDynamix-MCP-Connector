@@ -136,8 +136,8 @@ export function registerTicketTools(server: McpServer, client: TdxClient) {
       if (params.priorityIds !== undefined) body.PriorityIDs = params.priorityIds;
       if (params.typeIds !== undefined) body.TypeIDs = params.typeIds;
       if (params.accountIds !== undefined) body.AccountIDs = params.accountIds;
-      if (params.responsibleUids !== undefined) body.ResponsibleUids = params.responsibleUids;
-      if (params.responsibleGroupIds !== undefined) body.ResponsibleGroupIDs = params.responsibleGroupIds;
+      if (params.responsibleUids !== undefined) body.ResponsibilityUids = params.responsibleUids;
+      if (params.responsibleGroupIds !== undefined) body.ResponsibilityGroupIDs = params.responsibleGroupIds;
       if (params.requestorUids !== undefined) body.RequestorUids = params.requestorUids;
       if (params.maxResults !== undefined) body.MaxResults = params.maxResults;
       try {
